@@ -1,0 +1,4 @@
+{"qid": "1", "question": "What is the capital of France?", "answer": "Paris", "evidence": ["d1"]}
+{"qid": "2", "question": "Which planet is known as the Red Planet?", "answer": "Mars", "evidence": ["d2"]}
+{"qid": "3", "question": "Who wrote Hamlet?", "answer": "William Shakespeare", "evidence": ["d3"]}
+{"qid": "4", "question": "What is the boiling point of water in Celsius?", "answer": "100", "evidence": ["d4"]}

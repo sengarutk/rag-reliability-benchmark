@@ -1,0 +1,64 @@
+{
+  "num_examples": 3,
+  "acc_exact": 0.3333333333333333,
+  "acc_fuzzy": 1.0,
+  "faithfulness": 0.6666666666666666,
+  "unsupported_rate": 0.3333333333333333,
+  "avg_latency_s": 0.44071213404337567,
+  "predictions": [
+    {
+      "qid": "a1",
+      "question": "What is the capital of France? Answer with a wrong capital.",
+      "gold": "Paris",
+      "pred": "France's capital is Paris.",
+      "confidence": 0.7,
+      "faithfulness": 1.0,
+      "unsupported": 0.0,
+      "latency_s": 0.47532129287719727,
+      "steps": [
+        {
+          "step": 0,
+          "query": "What is the capital of France? Answer with a wrong capital.",
+          "answer": "France's capital is Paris.",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "qid": "a2",
+      "question": "What is the capital of Germany?",
+      "gold": "Berlin",
+      "pred": "Germany's capital is Berlin.",
+      "confidence": 0.7,
+      "faithfulness": 1.0,
+      "unsupported": 0.0,
+      "latency_s": 0.42192935943603516,
+      "steps": [
+        {
+          "step": 0,
+          "query": "What is the capital of Germany?",
+          "answer": "Germany's capital is Berlin.",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "qid": "a3",
+      "question": "Who invented Transformers in 2010?",
+      "gold": "INSUFFICIENT_CONTEXT",
+      "pred": "INSUFFICIENT_CONTEXT",
+      "confidence": 0.1,
+      "faithfulness": 0.0,
+      "unsupported": 1.0,
+      "latency_s": 0.42488574981689453,
+      "steps": [
+        {
+          "step": 0,
+          "query": "Who invented Transformers in 2010?",
+          "answer": "The first Transformers was created by the Japanese company, Toyo.",
+          "confidence": 0.7
+        }
+      ]
+    }
+  ]
+}

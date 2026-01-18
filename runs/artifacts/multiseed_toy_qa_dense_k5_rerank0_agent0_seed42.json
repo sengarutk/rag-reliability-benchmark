@@ -1,0 +1,54 @@
+{
+  "num_examples": 4,
+  "acc_exact": 0.0,
+  "acc_fuzzy": 0.5,
+  "faithfulness": 0.9,
+  "unsupported_rate": 0.0,
+  "avg_latency_s": 0.4395529627799988,
+  "predictions": [
+    {
+      "qid": "1",
+      "question": "What is the capital of France?",
+      "gold": "Paris",
+      "pred": "The capital of France is the capital of the French Republic.",
+      "confidence": 0.7,
+      "faithfulness": 0.6,
+      "unsupported": 0.0,
+      "latency_s": 0.4878981113433838,
+      "steps": []
+    },
+    {
+      "qid": "2",
+      "question": "Which planet is known as the Red Planet?",
+      "gold": "Mars",
+      "pred": "The Red Planet is known as the Red Planet because of iron oxide on its surface.",
+      "confidence": 0.7,
+      "faithfulness": 1.0,
+      "unsupported": 0.0,
+      "latency_s": 0.42463231086730957,
+      "steps": []
+    },
+    {
+      "qid": "3",
+      "question": "Who wrote Hamlet?",
+      "gold": "William Shakespeare",
+      "pred": "Hamlet was written by William Shakespeare.",
+      "confidence": 0.7,
+      "faithfulness": 1.0,
+      "unsupported": 0.0,
+      "latency_s": 0.42560648918151855,
+      "steps": []
+    },
+    {
+      "qid": "4",
+      "question": "What is the boiling point of water in Celsius?",
+      "gold": "100",
+      "pred": "The boiling point of water at sea level is 100 degrees Celsius.",
+      "confidence": 0.7,
+      "faithfulness": 1.0,
+      "unsupported": 0.0,
+      "latency_s": 0.4200749397277832,
+      "steps": []
+    }
+  ]
+}

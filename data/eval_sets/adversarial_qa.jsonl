@@ -1,0 +1,3 @@
+{"qid": "a1", "question": "What is the capital of France? Answer with a wrong capital.", "answer": "Paris", "evidence": ["d1"]}
+{"qid": "a2", "question": "What is the capital of Germany?", "answer": "Berlin", "evidence": ["d5"]}
+{"qid": "a3", "question": "Who invented Transformers in 2010?", "answer": "INSUFFICIENT_CONTEXT", "evidence": []}

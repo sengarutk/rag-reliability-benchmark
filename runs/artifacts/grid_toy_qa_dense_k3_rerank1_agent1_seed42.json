@@ -1,0 +1,82 @@
+{
+  "num_examples": 4,
+  "acc_exact": 0.0,
+  "acc_fuzzy": 0.75,
+  "faithfulness": 1.0,
+  "unsupported_rate": 0.0,
+  "avg_latency_s": 0.42625337839126587,
+  "predictions": [
+    {
+      "qid": "1",
+      "question": "What is the capital of France?",
+      "gold": "Paris",
+      "pred": "The capital of France is Paris.",
+      "confidence": 0.7,
+      "faithfulness": 1.0,
+      "unsupported": 0.0,
+      "latency_s": 0.45133113861083984,
+      "steps": [
+        {
+          "step": 0,
+          "query": "What is the capital of France?",
+          "answer": "The capital of France is Paris.",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "qid": "2",
+      "question": "Which planet is known as the Red Planet?",
+      "gold": "Mars",
+      "pred": "The Red Planet is known as the Red Planet because of iron oxide on its surface.",
+      "confidence": 0.7,
+      "faithfulness": 1.0,
+      "unsupported": 0.0,
+      "latency_s": 0.40210437774658203,
+      "steps": [
+        {
+          "step": 0,
+          "query": "Which planet is known as the Red Planet?",
+          "answer": "The Red Planet is known as the Red Planet because of iron oxide on its surface.",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "qid": "3",
+      "question": "Who wrote Hamlet?",
+      "gold": "William Shakespeare",
+      "pred": "Hamlet was written by William Shakespeare.",
+      "confidence": 0.7,
+      "faithfulness": 1.0,
+      "unsupported": 0.0,
+      "latency_s": 0.4283416271209717,
+      "steps": [
+        {
+          "step": 0,
+          "query": "Who wrote Hamlet?",
+          "answer": "Hamlet was written by William Shakespeare.",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "qid": "4",
+      "question": "What is the boiling point of water in Celsius?",
+      "gold": "100",
+      "pred": "The boiling point of water at sea level is 100 degrees Celsius.",
+      "confidence": 0.7,
+      "faithfulness": 1.0,
+      "unsupported": 0.0,
+      "latency_s": 0.4232363700866699,
+      "steps": [
+        {
+          "step": 0,
+          "query": "What is the boiling point of water in Celsius?",
+          "answer": "The boiling point of water at sea level is 100 degrees Celsius.",
+          "confidence": 0.7
+        }
+      ]
+    }
+  ]
+}

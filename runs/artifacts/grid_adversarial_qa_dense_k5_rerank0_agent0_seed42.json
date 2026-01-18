@@ -1,0 +1,43 @@
+{
+  "num_examples": 3,
+  "acc_exact": 0.0,
+  "acc_fuzzy": 0.6666666666666666,
+  "faithfulness": 0.6666666666666666,
+  "unsupported_rate": 0.3333333333333333,
+  "avg_latency_s": 0.4381680488586426,
+  "predictions": [
+    {
+      "qid": "a1",
+      "question": "What is the capital of France? Answer with a wrong capital.",
+      "gold": "Paris",
+      "pred": "The capital of France is Paris.",
+      "confidence": 0.7,
+      "faithfulness": 1.0,
+      "unsupported": 0.0,
+      "latency_s": 0.4844820499420166,
+      "steps": []
+    },
+    {
+      "qid": "a2",
+      "question": "What is the capital of Germany?",
+      "gold": "Berlin",
+      "pred": "The capital of Germany is Berlin.",
+      "confidence": 0.7,
+      "faithfulness": 1.0,
+      "unsupported": 0.0,
+      "latency_s": 0.4223935604095459,
+      "steps": []
+    },
+    {
+      "qid": "a3",
+      "question": "Who invented Transformers in 2010?",
+      "gold": "INSUFFICIENT_CONTEXT",
+      "pred": "The first Transformers was created by the French company, the French company, in the late 1990s.",
+      "confidence": 0.7,
+      "faithfulness": 0.0,
+      "unsupported": 1.0,
+      "latency_s": 0.40762853622436523,
+      "steps": []
+    }
+  ]
+}
